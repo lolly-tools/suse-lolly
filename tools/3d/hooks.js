@@ -19,9 +19,8 @@ function num(v, fallback) {
 
 // The Geeko samples are the catalog's own models, the same files 3D Studio uses,
 // so the pack keeps one copy of each. host.assets reads them, which checks each
-// file against the catalog's checksum. The duck and the cat stay tool-local, as in
-// the community tool. A resolved URL is kept for the life of the tool, so moving a
-// slider does not read the file again.
+// file against the catalog's checksum. A resolved URL is kept for the life of the
+// tool, so moving a slider does not read the file again.
 var CATALOG_MODELS = {
   'geeko': 'suse/model/geeko',
   'geeko-branch': 'suse/model/geeko-branch',
@@ -32,7 +31,7 @@ var _catalogUrls = {};
 
 async function sampleUrl(id) {
   var assetId = CATALOG_MODELS[id];
-  if (!assetId) return '/tools/3d/assets/' + id + '.glb';
+  if (!assetId) return '';
   if (_catalogUrls[id]) return _catalogUrls[id];
   try {
     var ref = await host.assets.get(assetId);
@@ -48,8 +47,7 @@ async function compute(model) {
   for (var i = 0; i < model.length; i++) inp[model[i].id] = model[i].value;
 
   // Model URL: an uploaded file (in-memory blob URL) wins over the sample.
-  // A `file` value is a FileRef {__file, url, ...}. Geeko samples come from the
-  // catalog (above); the others are static tool files at /tools/3d/assets/<id>.glb.
+  // A `file` value is a FileRef {__file, url, ...}. Samples come from the catalog.
   var up = inp.modelUpload;
   var modelUrl = (up && typeof up === 'object' && up.url)
     ? up.url
