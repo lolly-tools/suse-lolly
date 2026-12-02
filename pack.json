@@ -42,8 +42,5 @@
     "suse/backgrounds/",
     "suse/illustrations/"
   ],
-  "reuseCommunityToolAssets": [
-    "3d/assets/cat.glb",
-    "3d/assets/duck.glb"
-  ]
+  "reuseCommunityToolAssets": []
 }

@@ -1,7 +1,7 @@
 {
   "id": "3d",
   "name": "3D",
-  "version": "1.3.5",
+  "version": "1.3.6",
   "deprecated": true,
   "replacedBy": "3d-studio",
   "listed": false,
@@ -37,9 +37,7 @@
       "options": [
         { "value": "geeko", "label": "Geeko" },
         { "value": "geeko-branch", "label": "Geeko on a branch" },
-        { "value": "geeko-sitting", "label": "Geeko sitting" },
-        { "value": "duck", "label": "Duck" },
-        { "value": "cat", "label": "Cat" }
+        { "value": "geeko-sitting", "label": "Geeko sitting" }
       ]
     },
     {
