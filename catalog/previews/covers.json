@@ -1,7 +1,7 @@
 {
  "v": 1,
  "source": {
-  "fingerprint": "798b426b1d2f1fedcd47314e82724813"
+  "fingerprint": "811a34adc6469906bf99ef954e52cfe3"
  },
  "contexts": {
   "c68d2750f4f1c949769788a535185323": "light",
@@ -9,7 +9,7 @@
  },
  "covers": {
   "design": {
-   "version": "1.52.3",
+   "version": "1.53.1",
    "light": {
     "templateId": "brand-starter",
     "file": "/catalog/previews/covers/design.light.svg"
@@ -42,7 +42,7 @@
    }
   },
   "chart": {
-   "version": "1.31.0",
+   "version": "1.31.1",
    "light": {
     "templateId": "brand-bars",
     "file": "/catalog/previews/covers/chart.light.svg"
@@ -74,8 +74,30 @@
     "file": "/catalog/previews/covers/qr-code.dark.svg"
    }
   },
+  "card-deck": {
+   "version": "1.0.0",
+   "light": {
+    "templateId": "brand-starter",
+    "file": "/catalog/previews/covers/card-deck.light.svg"
+   },
+   "dark": {
+    "templateId": "brand-starter",
+    "file": "/catalog/previews/covers/card-deck.dark.svg"
+   }
+  },
+  "card": {
+   "version": "1.0.1",
+   "light": {
+    "templateId": "brand-starter",
+    "file": "/catalog/previews/covers/card.light.svg"
+   },
+   "dark": {
+    "templateId": "brand-starter",
+    "file": "/catalog/previews/covers/card.dark.svg"
+   }
+  },
   "quote-card": {
-   "version": "1.1.0",
+   "version": "1.2.0",
    "light": {
     "templateId": "speaker",
     "file": "/catalog/previews/covers/quote-card.light.svg"
@@ -86,7 +108,7 @@
    }
   },
   "week": {
-   "version": "1.1.0",
+   "version": "1.2.0",
    "light": {
     "file": "/catalog/previews/covers/week.light.svg"
    },
@@ -95,34 +117,40 @@
    }
   },
   "scorecard": {
-   "version": "1.1.0",
+   "version": "1.2.0",
    "light": {
+    "templateId": "brand-starter",
     "file": "/catalog/previews/covers/scorecard.light.svg"
    },
    "dark": {
+    "templateId": "brand-starter",
     "file": "/catalog/previews/covers/scorecard.dark.svg"
    }
   },
   "email": {
-   "version": "1.1.0",
+   "version": "1.3.0",
    "light": {
+    "templateId": "brand-starter",
     "file": "/catalog/previews/covers/email.light.svg"
    },
    "dark": {
+    "templateId": "brand-starter",
     "file": "/catalog/previews/covers/email.dark.svg"
    }
   },
   "brief": {
-   "version": "1.1.0",
+   "version": "1.2.0",
    "light": {
+    "templateId": "brand-starter",
     "file": "/catalog/previews/covers/brief.light.svg"
    },
    "dark": {
+    "templateId": "brand-starter",
     "file": "/catalog/previews/covers/brief.dark.svg"
    }
   },
   "quote": {
-   "version": "1.1.0",
+   "version": "1.2.0",
    "light": {
     "templateId": "services",
     "file": "/catalog/previews/covers/quote.light.svg"
@@ -152,19 +180,8 @@
     "file": "/catalog/previews/covers/3d-studio.dark.webp"
    }
   },
-  "timezone": {
-   "version": "1.3.1",
-   "light": {
-    "templateId": "around-the-world",
-    "file": "/catalog/previews/covers/timezone.light.webp"
-   },
-   "dark": {
-    "templateId": "around-the-world",
-    "file": "/catalog/previews/covers/timezone.dark.webp"
-   }
-  },
   "agenda": {
-   "version": "1.4.1",
+   "version": "1.6.1",
    "light": {
     "templateId": "keynote-spotlight",
     "file": "/catalog/previews/covers/agenda.light.svg"
@@ -183,6 +200,13 @@
    "dark": {
     "templateId": "brand-starter",
     "file": "/catalog/previews/covers/work-avatar.dark.svg"
+   }
+  },
+  "icon": {
+   "version": "1.1.4",
+   "light": {
+    "templateId": "brand-starter",
+    "file": "/catalog/previews/covers/icon.light.svg"
    }
   },
   "gradient": {
@@ -207,15 +231,6 @@
     "file": "/catalog/previews/covers/frame.dark.svg"
    }
   },
-  "synth": {
-   "version": "0.2.4",
-   "light": {
-    "file": "/catalog/previews/covers/synth.light.webp"
-   },
-   "dark": {
-    "file": "/catalog/previews/covers/synth.dark.webp"
-   }
-  },
   "growth": {
    "version": "1.1.4",
    "light": {
@@ -228,7 +243,7 @@
    }
   },
   "signature": {
-   "version": "1.0.1",
+   "version": "1.0.2",
    "light": {
     "templateId": "brand-starter",
     "file": "/catalog/previews/covers/signature.light.svg"
@@ -238,19 +253,8 @@
     "file": "/catalog/previews/covers/signature.dark.svg"
    }
   },
-  "link-card": {
-   "version": "1.1.0",
-   "light": {
-    "templateId": "og",
-    "file": "/catalog/previews/covers/link-card.light.svg"
-   },
-   "dark": {
-    "templateId": "og",
-    "file": "/catalog/previews/covers/link-card.dark.svg"
-   }
-  },
   "stationery": {
-   "version": "1.1.0",
+   "version": "1.2.0",
    "light": {
     "templateId": "card-card-back",
     "file": "/catalog/previews/covers/stationery.light.svg"
@@ -264,21 +268,21 @@
    "version": "2.1.0",
    "light": {
     "templateId": "brand-starter",
-    "file": "/catalog/previews/covers/print-sheet.light.webp"
+    "file": "/catalog/previews/covers/print-sheet.light.svg"
    },
    "dark": {
     "templateId": "brand-starter",
-    "file": "/catalog/previews/covers/print-sheet.dark.webp"
+    "file": "/catalog/previews/covers/print-sheet.dark.svg"
    }
   },
   "certificate": {
    "version": "1.2.2",
    "light": {
-    "templateId": "award-team-of-the-year",
+    "templateId": "award",
     "file": "/catalog/previews/covers/certificate.light.svg"
    },
    "dark": {
-    "templateId": "award-team-of-the-year",
+    "templateId": "award",
     "file": "/catalog/previews/covers/certificate.dark.svg"
    }
   },
@@ -294,7 +298,7 @@
    }
   },
   "pricing-table": {
-   "version": "1.2.0",
+   "version": "1.3.0",
    "light": {
     "templateId": "saas",
     "file": "/catalog/previews/covers/pricing-table.light.svg"
@@ -319,15 +323,15 @@
    "version": "1.2.0",
    "light": {
     "templateId": "brand-starter",
-    "file": "/catalog/previews/covers/finish-preview.light.webp"
+    "file": "/catalog/previews/covers/finish-preview.light.svg"
    },
    "dark": {
     "templateId": "brand-starter",
-    "file": "/catalog/previews/covers/finish-preview.dark.webp"
+    "file": "/catalog/previews/covers/finish-preview.dark.svg"
    }
   },
   "battlecards": {
-   "version": "1.4.0",
+   "version": "1.6.0",
    "light": {
     "templateId": "brand-starter",
     "file": "/catalog/previews/covers/battlecards.light.svg"
@@ -348,6 +352,13 @@
     "file": "/catalog/previews/covers/audiogram.dark.webp"
    }
   },
+  "wordmark": {
+   "version": "1.0.3",
+   "light": {
+    "templateId": "brand-starter",
+    "file": "/catalog/previews/covers/wordmark.light.svg"
+   }
+  },
   "deck-builder": {
    "version": "1.3.1",
    "light": {
@@ -355,7 +366,6 @@
     "file": "/catalog/previews/covers/deck-builder.light.webp"
    },
    "dark": {
-    "templateId": "brand-starter",
     "file": "/catalog/previews/covers/deck-builder.dark.webp"
    }
   },
@@ -370,6 +380,13 @@
     "file": "/catalog/previews/covers/deck-studio.dark.webp"
    }
   },
+  "booth-studio": {
+   "version": "0.4.1",
+   "light": {
+    "templateId": "brand-starter",
+    "file": "/catalog/previews/covers/booth-studio.light.webp"
+   }
+  },
   "record": {
    "version": "1.5.0",
    "light": {
@@ -377,8 +394,14 @@
     "file": "/catalog/previews/covers/record.light.webp"
    },
    "dark": {
-    "templateId": "landscape-intro",
     "file": "/catalog/previews/covers/record.dark.webp"
+   }
+  },
+  "doc-studio": {
+   "version": "1.5.0",
+   "light": {
+    "templateId": "field-report",
+    "file": "/catalog/previews/covers/doc-studio.light.svg"
    }
   },
   "pose-geeko": {
@@ -388,6 +411,13 @@
    },
    "dark": {
     "file": "/catalog/previews/covers/pose-geeko.dark.svg"
+   }
+  },
+  "lottie-digi-ad": {
+   "version": "1.0.4",
+   "light": {
+    "templateId": "brand-starter",
+    "file": "/catalog/previews/covers/lottie-digi-ad.light.svg"
    }
   },
   "logo-lockup-partner": {
@@ -413,7 +443,7 @@
    }
   },
   "logo-wall": {
-   "version": "1.9.0",
+   "version": "1.12.0",
    "light": {
     "templateId": "brand-starter",
     "file": "/catalog/previews/covers/logo-wall.light.svg"
@@ -423,8 +453,15 @@
     "file": "/catalog/previews/covers/logo-wall.dark.svg"
    }
   },
-  "calendar-ics": {
+  "multi-page-pdf": {
    "version": "1.3.0",
+   "light": {
+    "templateId": "annual-report",
+    "file": "/catalog/previews/covers/multi-page-pdf.light.svg"
+   }
+  },
+  "calendar-ics": {
+   "version": "1.4.0",
    "light": {
     "templateId": "month",
     "file": "/catalog/previews/covers/calendar-ics.light.svg"
@@ -446,11 +483,13 @@
    }
   },
   "wayfinding-signage": {
-   "version": "1.3.0",
+   "version": "1.6.0",
    "light": {
+    "templateId": "brand-starter",
     "file": "/catalog/previews/covers/wayfinding-signage.light.svg"
    },
    "dark": {
+    "templateId": "brand-starter",
     "file": "/catalog/previews/covers/wayfinding-signage.dark.svg"
    }
   },

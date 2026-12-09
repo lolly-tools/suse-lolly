@@ -1,15 +1,15 @@
 {
   "id": "brand-starter-dark",
-  "name": "Master brand · dark",
+  "name": "Product lockup · dark",
   "category": "Brand",
-  "description": "The official SUSE master mark on transparency.",
+  "description": "An official SUSE product lockup on transparency.",
   "values": {
-    "name": "",
+    "name": "Cloud",
     "orientation": "stacked",
     "polarity": "negative",
     "treatment": "colour",
     "background": "transparent",
-    "size": "square"
+    "size": "wide"
   },
   "galleryCover": true,
   "galleryTheme": "dark"

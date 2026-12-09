@@ -67,7 +67,7 @@
       "id": "separator",
       "label": "Separator",
       "type": "boolean",
-      "default": true,
+      "default": false,
       "help": "Show a divider line between the quote and the speaker."
     },
     {

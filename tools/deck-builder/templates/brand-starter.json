@@ -1,30 +1,27 @@
 {
   "id": "brand-starter",
-  "name": "Picture opening",
+  "name": "Opening point",
   "category": "Brand",
-  "description": "A wide deck that opens on a picture and a headline, then makes its points.",
+  "description": "A wide deck that opens on a bold statement, then makes its points.",
   "galleryCover": true,
   "values": {
     "size": "wide",
     "theme": "auto",
-    "pageNumbers": true,
+    "pageNumbers": false,
     "brandLogo": true,
     "deck": [
       {
-        "layout": "split",
-        "theme": "auto",
-        "content": "# Open to what comes next",
-        "media1": {
-          "id": "lolly/demo/sample-photo"
-        },
-        "media2": {
-          "id": "lolly/demo/sample-portrait"
-        }
-      },
-      {
         "layout": "mainpoint",
         "theme": "primary",
-        "content": "# One idea on each slide"
+        "content": "# Open to what comes next"
+      },
+      {
+        "layout": "split",
+        "theme": "auto",
+        "content": "# One idea on each slide",
+        "media1": {
+          "id": "lolly/demo/sample-photo"
+        }
       },
       {
         "layout": "auto",
