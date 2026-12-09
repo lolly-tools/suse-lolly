@@ -137,7 +137,7 @@
       "id": "heading",
       "label": "Heading",
       "type": "text",
-      "default": "> heading",
+      "default": "Open for\nwhat’s next.",
       "help": "The big, impactful line. Start it with > for a leading arrow, or leave it empty to omit it."
     },
     {
@@ -167,7 +167,7 @@
       "id": "subheading",
       "label": "Subheading",
       "type": "text",
-      "default": "Subheading",
+      "default": "",
       "help": "A supporting line under the heading. Supports markdown: **bold**, *italic*, ~~strikethrough~~."
     },
     {
@@ -197,7 +197,7 @@
       "id": "body",
       "label": "Body text",
       "type": "longtext",
-      "default": "Body text\n\n> supports bullets\n> like these\n\n**bold** and *italic*",
+      "default": "",
       "rows": 4,
       "help": "Supports markdown: **bold**, *italic*, ~~strikethrough~~, and bullet lists (lines starting with - )."
     },
