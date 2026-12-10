@@ -1012,6 +1012,17 @@
   "dark": {
     "color": {
       "$type": "color",
+      "chrome": {
+        "$description": "Dark app surfaces with a black page and a Pine tint on cards and controls.",
+        "page": { "$value": "{color.brand.black}" },
+        "raised": { "$value": "#0b100e" },
+        "overlay": { "$value": "#161e1a" },
+        "muted": { "$value": "#121a16" },
+        "hover": { "$value": "#203028" },
+        "edge": { "$value": "#38463e" },
+        "ink": { "$value": "{color.ramp.fog.8}" },
+        "muted-ink": { "$value": "{color.ramp.fog.6}" }
+      },
       "semantic": {
         "$type": "color",
         "$description": "The seven semantic slots for the dark look: White text on a Pine ground, with the colourway lead as primary.",
