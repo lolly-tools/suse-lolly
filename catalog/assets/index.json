@@ -37,8 +37,8 @@
         {
           "format": "json",
           "url": "/catalog/assets/suse/tokens/brand.json",
-          "checksum": "sha256-VPQr7Q8EEmwADY2cylHESBJZ48tcuWgHOK/+6Wkwv3k=",
-          "size": 46349
+          "checksum": "sha256-Fg9bzd/84b+Ac85mJT7ZOHt+pLKzwmMAg1OM1IbcEyw=",
+          "size": 46850
         }
       ],
       "license": "LicenseRef-SUSE-Proprietary",
