@@ -9698,22 +9698,23 @@
     {
       "id": "suse/skill/brand",
       "name": "SUSE brand standards",
-      "description": "The SUSE brand team's official brand standards for generative AI work: company position, boilerplate and tagline, logo use, colour, typography and capitalisation.",
+      "description": "The SUSE brand team's official brand standards for generative AI work: company position, naming and trademarks, logo rules, CSS colour tokens and ramps, infinity components, icons and illustrations, typography, presentations, social media, photography, the Geeko brand character, motion, partner branding, merchandise and sound.",
       "type": "skill",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "tier": "core",
       "tags": [
         "skill",
         "brand",
         "guidelines",
-        "official"
+        "official",
+        "geeko"
       ],
       "formats": [
         {
           "format": "md",
           "url": "/catalog/assets/suse/skills/brand/SKILL.md",
-          "checksum": "sha256-lOUNYrtKZ+b8HT8Tm4UnWCdaXff4X6oiF9j1pusfp2Q=",
-          "size": 10992
+          "checksum": "sha256-QOgjG//KlMVjhX+u0NJwwBb+SQEaM9Jy7FlmSmrk7Ts=",
+          "size": 60388
         }
       ],
       "license": "LicenseRef-SUSE-Proprietary",
@@ -9749,13 +9750,32 @@
       "meta": {
         "skill": {
           "name": "suse-brand",
-          "description": "The SUSE brand team's official brand standards: company position, boilerplate and tagline, logo use, the colour palette and approved combinations, typography, capitalisation and layout. Read this first for any SUSE work, whatever the medium.",
+          "description": "The SUSE brand team's official brand standards: company position, naming and trademarks, logo rules, CSS colour tokens and ramps, infinity components, icons and illustrations, typography, presentations, social media, photography, the Geeko brand character, motion, partner branding, merchandise and sound. Read this first for any SUSE work, whatever the medium.",
           "discipline": "brand",
           "audience": "public",
           "status": "approved",
-          "skillRevision": "1.0.1",
+          "skillRevision": "2026.12.15",
+          "reviewed": "2026-12-15",
           "owner": "SUSE Brand team",
-          "revisionNote": "Two spelling fixes approved by the brand owner: \"bacground\" is now \"background\" and \"Watehole\" is now \"Waterhole\". The text is otherwise the brand team's version 1 as supplied."
+          "revisionNote": "Updated from SUSE-DesignMD SUSE-Brand-Standards.md (2e729a401b, 2026-12-15): adds naming and trademarks, CSS colour tokens and ramps, gradients, infinity components, icons vs illustrations, SUSE Mono and eyebrows, slide and social specs, photography, the Geeko brand character, motion, partner branding, merchandise and sound.",
+          "references": [
+            {
+              "url": "https://cdn.bfldr.com/FQEVVFCB/at/tr6vc8nms9hxsf4ccfkx56kc/SUSE_Logo-hor_L_Green-pos_sRGB.svg?auto=webp&format=png",
+              "asset": "suse/logo/hor-pos-green"
+            },
+            {
+              "url": "https://cdn.bfldr.com/FQEVVFCB/at/gvp9kp599v3pnwsnv83vrg9m/SUSE_Logo-hor_L_Green-White-neg_sRGB.png?auto=webp&format=png",
+              "asset": "suse/logo/hor-neg-green"
+            },
+            {
+              "url": "https://cdn.bfldr.com/FQEVVFCB/at/9t2kr36gggqssn8vs8vpv/SUSE_Logo-hor_L_Black-pos_sRGB.png?auto=webp&format=png",
+              "asset": "suse/logo/hor-pos-black"
+            },
+            {
+              "url": "https://cdn.bfldr.com/FQEVVFCB/at/w3b3hjskqccpnzbh5r4r8q3/SUSE_Logo-hor_L_White-neg_sRGB.png?auto=webp&format=png",
+              "asset": "suse/logo/hor-neg-white"
+            }
+          ]
         }
       },
       "added": "2026-10-23"
