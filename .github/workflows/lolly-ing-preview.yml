@@ -100,7 +100,7 @@ jobs:
           sparse-checkout: .github/lolly-ing-preview
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
         with:
-          node-version: '26'
+          node-version: '^26.15.1'
           package-manager-cache: false
       - name: Check the inputs
         id: inputs
@@ -212,7 +212,7 @@ jobs:
           sparse-checkout: .github/lolly-ing-preview
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
         with:
-          node-version: '26'
+          node-version: '^26.15.1'
           package-manager-cache: false
       - name: Check that Work vendors and pins LSHA
         run: node "$TOOL" checkouts --work work
@@ -289,7 +289,7 @@ jobs:
           sparse-checkout: .github/lolly-ing-preview
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
         with:
-          node-version-file: lolly/.nvmrc
+          node-version: '^26.15.1'
           package-manager-cache: false
       - name: Check the sources and the lolly.ing pin
         env:
@@ -368,7 +368,7 @@ jobs:
           run_install: false
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
         with:
-          node-version-file: lolly/.nvmrc
+          node-version: '^26.15.1'
           cache: pnpm
           cache-dependency-path: lolly/pnpm-lock.yaml
       - name: Check the sources
@@ -465,7 +465,7 @@ jobs:
           sparse-checkout: .github/lolly-ing-preview
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
         with:
-          node-version-file: lolly/.nvmrc
+          node-version: '^26.15.1'
           package-manager-cache: false
       - name: Check the source and the lolly.ing pin
         env:
@@ -603,7 +603,7 @@ jobs:
           sparse-checkout: .github/lolly-ing-preview
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
         with:
-          node-version-file: lolly/.nvmrc
+          node-version: '^26.15.1'
           package-manager-cache: false
       - name: Free runner disk for the image
         run: |
