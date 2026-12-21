@@ -35,6 +35,7 @@ var STATUS = {
   attendee:  { label: 'Attendee',  color: '#475569' },
   speaker:   { label: 'Speaker',   color: '#30ba78' },
   presenter: { label: 'Presenter', color: '#0a9bd6' },
+  partner:   { label: 'Partner',   color: '#008657' },
   sponsor:   { label: 'Sponsor',   color: '#e0972b' },
   exhibitor: { label: 'Exhibitor', color: '#7b61ff' },
   organizer: { label: 'Organizer', color: '#fb7a3c' },
@@ -77,10 +78,39 @@ async function compute(model) {
   var st = STATUS[inputs.status] || STATUS.attendee;
   var accent = (typeof inputs.roleColor === 'string' && inputs.roleColor.trim())
     ? inputs.roleColor.trim() : st.color;
+  var styled = inputs.eventLook === 'signal' || inputs.eventLook === 'orbit';
+  function ratio(a, b) {
+    var x = relLuminance(a), y = relLuminance(b);
+    return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05);
+  }
+  function inkOn(surface) {
+    if (!styled) return idealInk(surface);
+    var candidates = [brandInk, paper, '#000000', '#ffffff'];
+    return candidates.find(function (ink) { return ratio(surface, ink) >= 4.5; });
+  }
+  async function token(name, fallback) {
+    var v;
+    try { v = await host.tokens.resolve('{color.semantic.' + name + '}'); } catch (e) { return fallback; }
+    return /^#([0-9a-f]{3}|[0-9a-f]{6})$/i.test(v) ? v : fallback;
+  }
+  var brandInk = '#0c322c', paper = '#ffffff';
+  if (styled) {
+    brandInk = await token('text', brandInk);
+    paper = await token('surface', paper);
+    if (!inputs.roleColor) {
+      var role = { speaker: 'primary', presenter: 'secondary', attendee: 'muted', sponsor: 'secondary', partner: 'secondary',
+        exhibitor: 'primary', staff: 'primary', volunteer: 'secondary' }[inputs.status] || 'text';
+      accent = await token(role, st.color);
+      if (ratio(accent, bg) < 1.4) accent = await token('primary', st.color);
+    }
+  }
+  var longest = Math.max(String(inputs.firstname || '').length, String(inputs.lastname || '').length);
+  out.nameScale = Math.min(11, 138 / Math.max(1, longest));
   out.statusLabel = st.label;
   out.statusColor = accent;
-  out.statusInk = idealInk(accent);
-  out.ink = idealInk(bg);
+  out.statusInk = inkOn(accent);
+  out.ink = inkOn(bg);
+  out.detailInk = styled && ratio(accent, bg) < 4.5 ? out.ink : accent;
   out.muted = isDark(bg) ? 'rgba(255,255,255,0.66)' : 'rgba(12,50,44,0.60)';
   out.hairline = isDark(bg) ? 'rgba(255,255,255,0.16)' : 'rgba(12,50,44,0.12)';
   // The card's actual paint: contrast (ink/muted/hairline above) still derives from
@@ -96,8 +126,8 @@ async function compute(model) {
     .map(function (t) {
       var c = (typeof t.color === 'string' && t.color.trim()) ? t.color.trim() : '';
       return c
-        ? { label: t.label.trim(), bg: c, fg: idealInk(c), outline: c }
-        : { label: t.label.trim(), bg: 'transparent', fg: accent, outline: accent };
+        ? { label: t.label.trim(), bg: c, fg: inkOn(c), outline: c }
+        : { label: t.label.trim(), bg: 'transparent', fg: out.detailInk, outline: out.detailInk };
     });
 
   // The optional QR is composed from the qr-code tool (tool.json `composes`) and
