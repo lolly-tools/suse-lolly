@@ -112,16 +112,54 @@ line-height: 1;
 .ebadge-landscape .ebadge-name { font-size: 11cqmin; }
 .ebadge-landscape .ebadge-role { font-size: 7cqmin; }
 .ebadge-landscape .ebadge-qr { width: 26cqmin; height: 26cqmin; }
+
+.ebadge:is(.ebadge-signal,.ebadge-orbit) {
+  font-family: var(--font-brand, 'SUSE', sans-serif);
+  border-radius: 0;
+  print-color-adjust: exact;
+}
+.ebadge:is(.ebadge-signal,.ebadge-orbit) .ebadge-name {
+  font-size: clamp(4cqmin, calc(var(--name-scale) * 1cqmin), 11cqmin);
+  letter-spacing: -.035em;
+}
+.ebadge:is(.ebadge-signal,.ebadge-orbit) .ebadge-company { color: var(--detail); }
+.ebadge:is(.ebadge-signal,.ebadge-orbit) :is(.ebadge-pron,.ebadge-event) { color: var(--ink); }
+.ebadge-orbit .ebadge-logo { max-width: 49%; }
+.ebadge-signal .ebadge-logo { max-width: 55%; }
+.ebadge-signal .ebadge-role { text-align: left; }
+.ebadge-signal .ebadge-head { align-items: flex-start; text-align: start; }
+.ebadge-signal .ebadge-id { text-align: start; }
+.ebadge-signal .ebadge-tracks { justify-content: flex-start; }
+.ebadge-signal .ebadge-accent { height: 3.5cqmin; background: linear-gradient(90deg,var(--accent) 65%,transparent 65% 68%,var(--accent) 68% 79%,transparent 79% 82%,var(--accent) 82%); }
+.ebadge-signal .ebadge-role { text-transform: uppercase; letter-spacing: .045em; border-inline-start: 1.5cqmin solid; padding-inline-start: 3cqmin; }
+.ebadge-orbit .ebadge-accent { height: 0; }
+.ebadge-orbit .ebadge-rim {
+  position: absolute; pointer-events: none; border-radius: 50%;
+  width: 53cqmin; height: 53cqmin; right: -32cqmin; top: -33cqmin;
+  border: 5cqmin solid var(--accent);
+}
+.ebadge-orbit .ebadge-rim-thin { right: -27cqmin; top: -28cqmin; border-width: 1cqmin; }
+.ebadge-orbit .ebadge-track { border-radius: 10cqmin; }
+.ebadge-orbit .ebadge-role { display: flex; gap: 2cqmin; align-items: center; }
+.ebadge-orbit .ebadge-dot { width: 4cqmin; height: 4cqmin; border: 1.3cqmin solid; border-radius: 50%; }
+.ebadge-orbit.ebadge-landscape .ebadge-head { padding-right: 20cqmin; }
+.ebadge-landscape:is(.ebadge-signal,.ebadge-orbit) .ebadge-id { gap: 1cqmin; }
+.ebadge-landscape:is(.ebadge-signal,.ebadge-orbit) .ebadge-qr { width: 19cqmin; height: 19cqmin; }
+.ebadge-landscape:is(.ebadge-signal,.ebadge-orbit) .ebadge-logo { max-height: 15cqmin; }
 </style>
 
 <div class="ebadge-stage" data-lolly-anno="{{size}}">
-  <div class="ebadge ebadge-{{orient}}"
+  <div class="ebadge ebadge-{{orient}} ebadge-{{eventLook}}"
        style="aspect-ratio: {{aspW}} / {{aspH}};
-              --accent: {{statusColor}}; --accent-ink: {{statusInk}};
+              --name-scale: {{nameScale}}; --detail: {{detailInk}}; --accent: {{statusColor}}; --accent-ink: {{statusInk}};
               --ink: {{ink}}; --muted: {{muted}}; --hairline: {{hairline}};
               background: {{default cardBg '#ffffff'}};">
 
     <div class="ebadge-accent"></div>
+    {{#if (eq eventLook "orbit")}}
+      <span aria-hidden="true" class="ebadge-rim"></span>
+      <span aria-hidden="true" class="ebadge-rim ebadge-rim-thin"></span>
+    {{/if}}
 
     <header class="ebadge-head">
       {{#if eventLogo}}
@@ -146,7 +184,7 @@ line-height: 1;
     </main>
 
     <footer class="ebadge-foot" data-lolly-anno="{{roleColor}}">
-      <div class="ebadge-role" data-lolly-anno="{{status}}">{{statusLabel}}</div>
+      <div class="ebadge-role" data-lolly-anno="{{status}}">{{#if (eq eventLook "orbit")}}<span class="ebadge-dot" aria-hidden="true"></span>{{/if}}{{statusLabel}}</div>
       {{#if showQr}}{{#if url}}{{#if badgeQr}}<div class="ebadge-qr"><img src="{{asset badgeQr}}" alt=""></div>{{/if}}{{/if}}{{/if}}
     </footer>
   </div>
