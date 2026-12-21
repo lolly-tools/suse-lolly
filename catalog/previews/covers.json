@@ -1,7 +1,7 @@
 {
  "v": 1,
  "source": {
-  "fingerprint": "f807111a1096c01b8e0c29473e213136"
+  "fingerprint": "3692610a3e9c0f914346d5a82d647115"
  },
  "contexts": {
   "c68d2750f4f1c949769788a535185323": "light",
@@ -165,9 +165,11 @@
   "deck-builder": {
    "version": "1.3.1",
    "light": {
+    "templateId": "brand-starter",
     "file": "/catalog/previews/covers/deck-builder.light.webp"
    },
    "dark": {
+    "templateId": "brand-starter",
     "file": "/catalog/previews/covers/deck-builder.dark.webp"
    }
   },
@@ -412,9 +414,11 @@
   "record": {
    "version": "1.5.0",
    "light": {
+    "templateId": "landscape-intro",
     "file": "/catalog/previews/covers/record.light.webp"
    },
    "dark": {
+    "templateId": "landscape-intro",
     "file": "/catalog/previews/covers/record.dark.webp"
    }
   },
