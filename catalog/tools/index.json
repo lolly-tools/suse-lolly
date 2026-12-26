@@ -1,6 +1,6 @@
 {
   "version": "1",
-  "generatedAt": "2026-12-25T21:22:54.014Z",
+  "generatedAt": "2026-12-26T20:31:13.973Z",
   "tools": [
     {
       "id": "color-block",
@@ -9059,7 +9059,7 @@
       "id": "flythrough",
       "name": "Flythrough",
       "description": "Fly a 3D camera through a screenshot. The picture lifts into layers at real depth; a timeline of poses animates the move. Export as video.",
-      "version": "0.2.7",
+      "version": "0.3.1",
       "status": "official",
       "category": "designer",
       "tags": [
@@ -9096,7 +9096,13 @@
           "id": "brand-starter",
           "name": "Open in motion",
           "category": "Brand",
-          "description": "Brand chart bars lifted into 3D layers and camera depth.",
+          "description": "Brand chart bars lifted into 3D layers and camera depth."
+        },
+        {
+          "id": "coastal-atlas",
+          "name": "Coastal atlas",
+          "category": "Motion",
+          "description": "Lift a paper coastline into relief. Swap in your own layered SVG.",
           "galleryCover": true
         }
       ],
