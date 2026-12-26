@@ -1,6 +1,6 @@
 {
   "version": "1",
-  "generatedAt": "2026-12-26T20:31:13.973Z",
+  "generatedAt": "2026-12-26T20:47:01.590Z",
   "tools": [
     {
       "id": "color-block",
@@ -17782,7 +17782,7 @@
       "id": "3d-studio",
       "name": "3D Studio",
       "description": "Build a landscape or stage SVG artwork, type and 3D models. Choose lighting and camera motion for a still or a looping clip.",
-      "version": "0.16.0",
+      "version": "0.17.0",
       "status": "official",
       "category": "designer",
       "tags": [
